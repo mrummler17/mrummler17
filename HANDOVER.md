@@ -40,3 +40,67 @@
   banner blob `93cbd2c4bf072498574cbe05b6ddf494343ab0e5` unchanged;
   markdownlint with MD041 disabled; `git diff --check` clean.
 - The profile README updates on the public profile only after this PR is merged.
+
+## 2026-12-05 Portfolio and Grok Build
+
+- Branch: `cursor/profile-portfolio-grok-build-edf7`; base: `c78468a` on `main`.
+- Presents the existing project list as a portfolio. Adds a short section on
+  building with Grok Build (formerly Cursor): cloud agents, Projects, GitHub
+  pull requests, and the ship-pr workflow as designed and piloted in rehearsal.
+- Keeps the banner, approved introduction, project descriptions and links,
+  "How I work", and the contact line. PledgeBoard and TowWise stay portfolio
+  links only. No application repositories were opened.
+- Verified in this environment: wording matches the supplied facts; banner blob
+  `93cbd2c4bf072498574cbe05b6ddf494343ab0e5` unchanged; markdownlint with MD041
+  disabled; `git diff --check` clean. Live HTTP checks of the four public sites
+  could not be repeated from this environment.
+- The profile README updates on the public profile only after this PR is merged.
+
+## 2026-12-05 Portfolio groups
+
+- Same branch: `cursor/profile-portfolio-grok-build-edf7`. Not merged.
+- Grouped the portfolio into featured products, motorsport applications, and
+  business tools. Added the eLearning Calculator site, Race Strategy App,
+  Race Timing Clock and Fine Print from documentation that could be read.
+- Pull requests 37, 38 and 126 stay plain text. Their repositories are
+  private, so they are not linked and the repository names are not published.
+- Banner unchanged. PledgeBoard and TowWise keep their existing descriptions
+  and links. Their production repositories were not opened.
+- Named projects with no visible repository are omitted from the README and
+  listed on the pull request. The profile updates only after merge.
+
+## 2026-12-05 Final labels
+
+- Same branch: `cursor/profile-portfolio-grok-build-edf7`. Not merged.
+- Restored RepoMedic, AI API Proxy Guard and IDA with the one-line
+  descriptions from `main`. No repository links and no status label, because
+  no repository was visible.
+- PledgeBoard, TowWise and the eLearning Calculator are labelled Published:
+  a public site is listed, and the application repositories were not reviewed.
+- Sydney 300 App is included as Archived from the strategy app docs only.
+  Stint Manager, PDF Direct and Flow X Roster stay out. Their purpose could
+  not be verified from docs already read.
+- Banner unchanged. No production repositories were opened. The profile
+  updates only after merge.
+
+## 2026-12-05 List polish
+
+- Same branch: `cursor/profile-portfolio-grok-build-edf7`. Not merged.
+- Rewrapped the eLearning Calculator and Fine Print items so a continuation
+  line does not start with a hyphen. GitHub was rendering those as nested
+  bullets.
+- PledgeBoard, TowWise and the eLearning Calculator are now labelled Active,
+  by Marcus's decision. The AI tools intro says they are a mix of projects
+  and experiments, and that not all are actively maintained. No individual
+  status or links were added to those three.
+- Sydney 300 App stays Archived. Stint Manager, PDF Direct and Flow X Roster
+  stay out until their descriptions are verified.
+- Banner unchanged. The profile updates only after merge.
+
+## 2026-12-05 Calculator wording
+
+- Same branch: `cursor/profile-portfolio-grok-build-edf7`. Not merged.
+- The eLearning Calculator line now uses Marcus's wording: it estimates
+  eLearning development hours using established instructional design models.
+  The link and the Active label are unchanged.
+- The profile updates only after merge.

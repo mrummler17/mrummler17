@@ -82,3 +82,17 @@
   not be verified from docs already read.
 - Banner unchanged. No production repositories were opened. The profile
   updates only after merge.
+
+## 2026-12-05 List polish
+
+- Same branch: `cursor/profile-portfolio-grok-build-edf7`. Not merged.
+- Rewrapped the eLearning Calculator and Fine Print items so a continuation
+  line does not start with a hyphen. GitHub was rendering those as nested
+  bullets.
+- PledgeBoard, TowWise and the eLearning Calculator are now labelled Active,
+  by Marcus's decision. The AI tools intro says they are a mix of projects
+  and experiments, and that not all are actively maintained. No individual
+  status or links were added to those three.
+- Sydney 300 App stays Archived. Stint Manager, PDF Direct and Flow X Roster
+  stay out until their descriptions are verified.
+- Banner unchanged. The profile updates only after merge.

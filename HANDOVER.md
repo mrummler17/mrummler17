@@ -40,3 +40,18 @@
   banner blob `93cbd2c4bf072498574cbe05b6ddf494343ab0e5` unchanged;
   markdownlint with MD041 disabled; `git diff --check` clean.
 - The profile README updates on the public profile only after this PR is merged.
+
+## 2026-12-05 Portfolio and Grok Build
+
+- Branch: `cursor/profile-portfolio-grok-build-edf7`; base: `c78468a` on `main`.
+- Presents the existing project list as a portfolio. Adds a short section on
+  building with Grok Build (formerly Cursor): cloud agents, Projects, GitHub
+  pull requests, and the ship-pr workflow as designed and piloted in rehearsal.
+- Keeps the banner, approved introduction, project descriptions and links,
+  "How I work", and the contact line. PledgeBoard and TowWise stay portfolio
+  links only. No application repositories were opened.
+- Verified in this environment: wording matches the supplied facts; banner blob
+  `93cbd2c4bf072498574cbe05b6ddf494343ab0e5` unchanged; markdownlint with MD041
+  disabled; `git diff --check` clean. Live HTTP checks of the four public sites
+  could not be repeated from this environment.
+- The profile README updates on the public profile only after this PR is merged.

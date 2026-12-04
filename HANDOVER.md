@@ -55,3 +55,16 @@
   disabled; `git diff --check` clean. Live HTTP checks of the four public sites
   could not be repeated from this environment.
 - The profile README updates on the public profile only after this PR is merged.
+
+## 2026-12-05 Portfolio groups
+
+- Same branch: `cursor/profile-portfolio-grok-build-edf7`. Not merged.
+- Grouped the portfolio into featured products, motorsport applications, and
+  business tools. Added the eLearning Calculator site, Race Strategy App,
+  Race Timing Clock and Fine Print from documentation that could be read.
+- Pull requests 37, 38 and 126 stay plain text. Their repositories are
+  private, so they are not linked and the repository names are not published.
+- Banner unchanged. PledgeBoard and TowWise keep their existing descriptions
+  and links. Their production repositories were not opened.
+- Named projects with no visible repository are omitted from the README and
+  listed on the pull request. The profile updates only after merge.

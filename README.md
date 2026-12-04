@@ -17,7 +17,8 @@ My focus is on building and maintaining useful products.
   pledge boards for schools, clubs and community groups.
 - **[TowWise](https://towwise.online)** (Active) - Route planning for towing.
 - **[eLearning Calculator](https://www.elearningcalculator.com)** (Active) -
-  Models course revenue, costs and profitability.
+  Estimates eLearning development hours using established instructional
+  design models.
 - **[Project E36](https://projecte36.com.au)** (Active) - Grassroots
   motorsport, team news and sponsorship.
 - **[RETSA Group](https://retsagroup.com.au)** (Active) - My business and

@@ -96,3 +96,11 @@
 - Sydney 300 App stays Archived. Stint Manager, PDF Direct and Flow X Roster
   stay out until their descriptions are verified.
 - Banner unchanged. The profile updates only after merge.
+
+## 2026-12-05 Calculator wording
+
+- Same branch: `cursor/profile-portfolio-grok-build-edf7`. Not merged.
+- The eLearning Calculator line now uses Marcus's wording: it estimates
+  eLearning development hours using established instructional design models.
+  The link and the Active label are unchanged.
+- The profile updates only after merge.

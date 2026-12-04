@@ -68,3 +68,17 @@
   and links. Their production repositories were not opened.
 - Named projects with no visible repository are omitted from the README and
   listed on the pull request. The profile updates only after merge.
+
+## 2026-12-05 Final labels
+
+- Same branch: `cursor/profile-portfolio-grok-build-edf7`. Not merged.
+- Restored RepoMedic, AI API Proxy Guard and IDA with the one-line
+  descriptions from `main`. No repository links and no status label, because
+  no repository was visible.
+- PledgeBoard, TowWise and the eLearning Calculator are labelled Published:
+  a public site is listed, and the application repositories were not reviewed.
+- Sydney 300 App is included as Archived from the strategy app docs only.
+  Stint Manager, PDF Direct and Flow X Roster stay out. Their purpose could
+  not be verified from docs already read.
+- Banner unchanged. No production repositories were opened. The profile
+  updates only after merge.

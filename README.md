@@ -13,11 +13,12 @@ My focus is on building and maintaining useful products.
 
 ### Featured products
 
-- **[PledgeBoard](https://pledgeboard.com.au)** - Fundraising pledge boards
-  for schools, clubs and community groups.
-- **[TowWise](https://towwise.online)** - Route planning for towing.
-- **[eLearning Calculator](https://www.elearningcalculator.com)** - Models
-  course revenue, costs and profitability.
+- **[PledgeBoard](https://pledgeboard.com.au)** (Published) - Fundraising
+  pledge boards for schools, clubs and community groups.
+- **[TowWise](https://towwise.online)** (Published) - Route planning for
+  towing.
+- **[eLearning Calculator](https://www.elearningcalculator.com)** (Published)
+  - Models course revenue, costs and profitability.
 - **[Project E36](https://projecte36.com.au)** (Active) - Grassroots
   motorsport, team news and sponsorship.
 - **[RETSA Group](https://retsagroup.com.au)** (Active) - My business and
@@ -35,6 +36,18 @@ My focus is on building and maintaining useful products.
 - **[Fine Print](https://fine-print-consumer-law-game.netlify.app)** (Active)
   - A short browser game about Australian consumer law and extended
   warranties.
+
+### AI and developer tools
+
+- **RepoMedic** - Repository hygiene, security triage and dependency
+  maintenance.
+- **AI API Proxy Guard** - Tools for safer, more controlled use of AI APIs.
+- **IDA** - AI-assisted business and learning workflows.
+
+### Earlier projects and prototypes
+
+- **Sydney 300 App** (Archived) - Earlier race-day build of the strategy
+  app, kept for reference.
 
 ## Building with Grok Build
 

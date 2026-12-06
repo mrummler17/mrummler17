@@ -137,3 +137,16 @@
 - The Basic Barista Course line is unchanged: built entirely with Claude
   Design, and it can be loaded into an LMS as SCORM.
 - The banner was not changed. The profile updates only after merge.
+
+## 2026-12-06 Telly and Claude API
+
+- Branch: `cursor/profile-telly-claude-edf7`, from `main` after pull request
+  6. Not merged.
+- Added Telly from Marcus's own account of the Raspberry Pi project: a Pi
+  behind a 2018 TV, asked from a phone, local weather, no subscription, one
+  HDMI cable, and it starts when the power comes on. No public link. The
+  suburb on the television screen was not copied onto the profile.
+- Added a Claude API line under AI and developer tools. No repository, site
+  or further description was available, so the line does not claim what the
+  calls do, and it does not say Telly uses the Claude API.
+- The banner was not changed. The profile updates only after merge.

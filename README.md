@@ -38,12 +38,13 @@ My focus is on building and maintaining useful products.
 
 ### Learning apps
 
-- **[Instructional Design Tycoon](https://instructional-design-tycoon.netlify.app)**
-  (Active) - A browser app about instructional design.
-- **[Underwritten](https://underwritten.netlify.app)** (Active) - A
-  browser app.
+- **[ID Tycoon](https://instructional-design-tycoon.netlify.app)** (Active) -
+  A browser game about instructional design, built with Claude.
+- **[Underwritten](https://underwritten.netlify.app)** (Active) - A browser
+  game about running an insurance company, built with Claude.
 - **[Basic Barista Course](https://basic-barista-course.netlify.app)**
-  (Active) - A browser course on basic barista skills.
+  (Active) - A barista course built entirely with Claude Design. It can be
+  loaded into a learning management system as SCORM.
 
 ### AI and developer tools
 

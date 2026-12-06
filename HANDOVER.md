@@ -116,3 +116,12 @@
   could not be opened from this environment, so the wording should be
   checked before merge.
 - The banner was not changed. The profile updates only after merge.
+
+## 2026-12-06 Learning app wording
+
+- Same branch: `cursor/profile-netlify-apps-edf7`. Not merged.
+- ID Tycoon is a browser game about instructional design. Underwritten is a
+  browser game about running an insurance company. Both were built with
+  Claude. The Basic Barista Course was built entirely with Claude Design
+  and can be loaded into an LMS as SCORM.
+- The banner was not changed. The profile updates only after merge.

@@ -125,3 +125,15 @@
   Claude. The Basic Barista Course was built entirely with Claude Design
   and can be loaded into an LMS as SCORM.
 - The banner was not changed. The profile updates only after merge.
+
+## 2026-12-06 Screen details
+
+- Same branch: `cursor/profile-netlify-apps-edf7`. Pull request 6. Not merged.
+- ID Tycoon now includes the screen details: a RETSA Group demo, 12 months,
+  real client dilemmas, 20 lessons, no sign-up, and scores stay on the device.
+- Underwritten now includes its screen details: a RETSA Group training demo,
+  12 quarters, surprise disasters, 15 lessons, no sign-up, and scores stay
+  on the device.
+- The Basic Barista Course line is unchanged: built entirely with Claude
+  Design, and it can be loaded into an LMS as SCORM.
+- The banner was not changed. The profile updates only after merge.

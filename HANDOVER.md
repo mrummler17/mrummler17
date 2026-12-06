@@ -104,3 +104,15 @@
   eLearning development hours using established instructional design models.
   The link and the Active label are unchanged.
 - The profile updates only after merge.
+
+## 2026-12-06 Learning apps
+
+- Branch: `cursor/profile-netlify-apps-edf7`, from `main` after the banner
+  update. Not merged.
+- Added Instructional Design Tycoon, Underwritten and the Basic Barista
+  Course from the connected Netlify account. Each is labelled Active and
+  linked to its public Netlify address.
+- The one-line descriptions were drafted from the site names. The pages
+  could not be opened from this environment, so the wording should be
+  checked before merge.
+- The banner was not changed. The profile updates only after merge.

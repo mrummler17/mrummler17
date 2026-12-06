@@ -36,6 +36,15 @@ My focus is on building and maintaining useful products.
 - **[Fine Print](https://fine-print-consumer-law-game.netlify.app)** (Active) -
   A short browser game about Australian consumer law and extended warranties.
 
+### Learning apps
+
+- **[Instructional Design Tycoon](https://instructional-design-tycoon.netlify.app)**
+  (Active) - A browser app about instructional design.
+- **[Underwritten](https://underwritten.netlify.app)** (Active) - A
+  browser app.
+- **[Basic Barista Course](https://basic-barista-course.netlify.app)**
+  (Active) - A browser course on basic barista skills.
+
 ### AI and developer tools
 
 A mix of projects and experiments. Not all are actively maintained.

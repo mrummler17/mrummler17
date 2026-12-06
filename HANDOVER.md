@@ -104,3 +104,36 @@
   eLearning development hours using established instructional design models.
   The link and the Active label are unchanged.
 - The profile updates only after merge.
+
+## 2026-12-06 Learning apps
+
+- Branch: `cursor/profile-netlify-apps-edf7`, from `main` after the banner
+  update. Not merged.
+- Added Instructional Design Tycoon, Underwritten and the Basic Barista
+  Course from the connected Netlify account. Each is labelled Active and
+  linked to its public Netlify address.
+- The one-line descriptions were drafted from the site names. The pages
+  could not be opened from this environment, so the wording should be
+  checked before merge.
+- The banner was not changed. The profile updates only after merge.
+
+## 2026-12-06 Learning app wording
+
+- Same branch: `cursor/profile-netlify-apps-edf7`. Not merged.
+- ID Tycoon is a browser game about instructional design. Underwritten is a
+  browser game about running an insurance company. Both were built with
+  Claude. The Basic Barista Course was built entirely with Claude Design
+  and can be loaded into an LMS as SCORM.
+- The banner was not changed. The profile updates only after merge.
+
+## 2026-12-06 Screen details
+
+- Same branch: `cursor/profile-netlify-apps-edf7`. Pull request 6. Not merged.
+- ID Tycoon now includes the screen details: a RETSA Group demo, 12 months,
+  real client dilemmas, 20 lessons, no sign-up, and scores stay on the device.
+- Underwritten now includes its screen details: a RETSA Group training demo,
+  12 quarters, surprise disasters, 15 lessons, no sign-up, and scores stay
+  on the device.
+- The Basic Barista Course line is unchanged: built entirely with Claude
+  Design, and it can be loaded into an LMS as SCORM.
+- The banner was not changed. The profile updates only after merge.

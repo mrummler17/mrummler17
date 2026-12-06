@@ -36,6 +36,20 @@ My focus is on building and maintaining useful products.
 - **[Fine Print](https://fine-print-consumer-law-game.netlify.app)** (Active) -
   A short browser game about Australian consumer law and extended warranties.
 
+### Learning apps
+
+- **[ID Tycoon](https://instructional-design-tycoon.netlify.app)** (Active) -
+  A browser game about freelance instructional design, built with Claude.
+  A RETSA Group demo with 12 months, real client dilemmas and 20 lessons.
+  No sign-up, and scores stay on your device.
+- **[Underwritten](https://underwritten.netlify.app)** (Active) - A browser
+  game about running an insurance company, built with Claude. A RETSA Group
+  training demo with 12 quarters, surprise disasters and 15 lessons. No
+  sign-up, and scores stay on your device.
+- **[Basic Barista Course](https://basic-barista-course.netlify.app)**
+  (Active) - A barista course built entirely with Claude Design. It can be
+  loaded into a learning management system as SCORM.
+
 ### AI and developer tools
 
 A mix of projects and experiments. Not all are actively maintained.

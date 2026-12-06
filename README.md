@@ -50,6 +50,13 @@ My focus is on building and maintaining useful products.
   (Active) - A barista course built entirely with Claude Design. It can be
   loaded into a learning management system as SCORM.
 
+### Home projects
+
+- **Telly** (Active) - A Raspberry Pi behind a 2018 TV. Ask from your phone
+  and the TV wakes, switches over and answers on screen. It shows the local
+  weather, suggests questions, and starts when the power comes on. No
+  subscription, and one HDMI cable.
+
 ### AI and developer tools
 
 A mix of projects and experiments. Not all are actively maintained.
@@ -57,6 +64,7 @@ A mix of projects and experiments. Not all are actively maintained.
 - **RepoMedic** - Repository hygiene, security triage and dependency
   maintenance.
 - **AI API Proxy Guard** - Tools for safer, more controlled use of AI APIs.
+- **Claude API** - Calls to the Claude API in my own work.
 - **IDA** - AI-assisted business and learning workflows.
 
 ### Earlier projects and prototypes

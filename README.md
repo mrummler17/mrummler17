@@ -96,4 +96,4 @@ use of AI.
 
 ## Contact
 
-[training@retsagroup.com.au](mailto:training@retsagroup.com.au)
+[mrummler@outlook.com](mailto:mrummler@outlook.com)

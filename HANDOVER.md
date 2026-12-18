@@ -150,3 +150,11 @@
   or further description was available, so the line does not claim what the
   calls do, and it does not say Telly uses the Claude API.
 - The banner was not changed. The profile updates only after merge.
+
+## 2026-12-18 Contact email
+
+- Branch: `cursor/profile-contact-email-b10a`; base: `add2ea7` on `main`.
+- Replaced the profile contact address `training@retsagroup.com.au` with
+  `mrummler@outlook.com`, including the matching `mailto:` link. No other
+  README wording, links or banner artwork changed.
+- The profile README updates on the public profile only after this PR is merged.
